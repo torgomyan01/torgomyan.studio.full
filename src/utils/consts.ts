@@ -150,6 +150,25 @@ const ciklevkaUrl = [
 
 export const Works = [
   {
+    name: 'Lucy Sound',
+    slug: 'lucy-sound',
+    imgUrl: 'images/lucy-sound.jpg',
+    links: [
+      {
+        name: 'Home',
+        url: 'https://lucy-sound.am/',
+      },
+      {
+        name: 'RU',
+        url: 'https://lucy-sound.am/ru',
+      },
+    ],
+    created:
+      'Next.js, TypeScript, React, Tailwind CSS, Prisma, MySQL, multi-language (hy/ru), online booking, calculator, cart',
+    description:
+      'Lucy Sound — аренда звука в Москве: готовые комплекты и прокат колонок для свадеб, корпоративов и мероприятий. Онлайн-подбор, корзина, бронирование и доставка.',
+  },
+  {
     name: 'GoCinema',
     slug: 'gocinema',
     imgUrl: 'images/gocinema.jpg',
